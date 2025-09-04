@@ -1,0 +1,530 @@
+{
+  "card": {
+    "log_id": "div2_sample_card",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "items": [
+            {
+              "type": "container",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "match_parent"
+              },
+              "items": [
+                {
+                  "type": "container",
+                  "width": {
+                    "type": "match_parent"
+                  },
+                  "height": {
+                    "type": "fixed",
+                    "value": 100
+                  },
+                  "items": [
+                    {
+                      "type": "image",
+                      "image_url": "https://starmix.com.ru/userfiles/icontel.png",
+                      "width": {
+                        "type": "fixed",
+                        "value": 50
+                      },
+                      "height": {
+                        "type": "fixed",
+                        "value": 50
+                      },
+                      "preload_required": true,
+                      "content_alignment_horizontal": "center",
+                      "content_alignment_vertical": "center",
+                      "scale": "stretch"
+                    },
+                    {
+                      "type": "text",
+                      "text": "Conference Hall",
+                      "width": {
+                        "type": "wrap_content",
+                        "constrained": false
+                      },
+                      "alignment_vertical": "center",
+                      "height": {
+                        "constrained": false,
+                        "type": "wrap_content"
+                      },
+                      "font_size": 18,
+                      "line_height": 0,
+                      "font_weight": "bold"
+                    },
+                    {
+                      "type": "image",
+                      "image_url": "https://cdn3.iconfinder.com/data/icons/google-material-design-icons/48/ic_settings_48px-1024.png",
+                      "width": {
+                        "type": "fixed",
+                        "value": 50
+                      },
+                      "height": {
+                        "type": "fixed",
+                        "value": 50
+                      },
+                      "preload_required": true,
+                      "scale": "fit"
+                    }
+                  ],
+                  "orientation": "horizontal",
+                  "alignment_vertical": "top",
+                  "content_alignment_horizontal": "space-around",
+                  "content_alignment_vertical": "center"
+                },
+                {
+                  "type": "tabs",
+                  "width": {
+                    "type": "match_parent"
+                  },
+                  "items": [
+                    {
+                      "title": "System",
+                      "div": {
+                        "type": "container",
+                        "width": {
+                          "type": "match_parent"
+                        },
+                        "items": [
+                          {
+                            "type": "container",
+                            "width": {
+                              "type": "match_parent"
+                            },
+                            "height": {
+                              "type": "wrap_content"
+                            },
+                            "items": [
+                              {
+                                "type": "text",
+                                "text": "Освещение",
+                                "width": {
+                                  "type": "fixed",
+                                  "value": 100
+                                },
+                                "font_size": 18,
+                                "margins": {
+                                  "top": 15
+                                }
+                              },
+                              {
+                                "type": "slider",
+                                "width": {
+                                  "type": "match_parent"
+                                },
+                                "thumb_style": {
+                                  "type": "shape_drawable",
+                                  "color": "#FFCC00",
+                                  "stroke": {
+                                    "color": "#ffffff",
+                                    "width": 3
+                                  },
+                                  "shape": {
+                                    "type": "rounded_rectangle",
+                                    "item_height": {
+                                      "type": "fixed",
+                                      "value": 32
+                                    },
+                                    "item_width": {
+                                      "type": "fixed",
+                                      "value": 32
+                                    },
+                                    "corner_radius": {
+                                      "type": "fixed",
+                                      "value": 100
+                                    }
+                                  }
+                                },
+                                "track_active_style": {
+                                  "type": "shape_drawable",
+                                  "color": "#FFCC00",
+                                  "shape": {
+                                    "type": "rounded_rectangle",
+                                    "item_height": {
+                                      "type": "fixed",
+                                      "value": 6
+                                    }
+                                  }
+                                },
+                                "track_inactive_style": {
+                                  "type": "shape_drawable",
+                                  "color": "#20000000",
+                                  "shape": {
+                                    "type": "rounded_rectangle",
+                                    "item_height": {
+                                      "type": "fixed",
+                                      "value": 6
+                                    }
+                                  }
+                                },
+                                "secondary_value_accessibility": {
+                                  "description": "Освещение"
+                                }
+                              },
+                              {
+                                "type": "text",
+                                "text": "Кондиционер",
+                                "font_size": 18,
+                                "width": {
+                                  "type": "wrap_content",
+                                  "constrained": true
+                                },
+                                "margins": {
+                                  "top": 15
+                                }
+                              },
+                              {
+                                "type": "switch",
+                                "width": {
+                                  "type": "wrap_content",
+                                  "constrained": true
+                                },
+                                "is_on_variable": "ac_on"
+                              },
+                              {
+                                "type": "text",
+                                "text": "Температура",
+                                "font_size": 18,
+                                "width": {
+                                  "type": "wrap_content",
+                                  "constrained": true
+                                },
+                                "margins": {
+                                  "top": 15
+                                }
+                              },
+                              {
+                                "type": "grid",
+                                "column_count": 3,
+                                "width": {
+                                  "type": "match_parent"
+                                },
+                                "alignment_horizontal": "center",
+                                "alignment_vertical": "center",
+                                "items": [
+                                  {
+                                    "text": "19",
+                                    "background": [
+                                      {
+                                        "type": "solid",
+                                        "color": "#fbf9f6"
+                                      }
+                                    ],
+                                    "text_color": "#000000",
+                                    "corners": 4,
+                                    "type": "_template_button",
+                                    "width": {
+                                      "type": "wrap_content",
+                                      "constrained": true
+                                    },
+                                    "font_size": 18
+                                  },
+                                  {
+                                    "text": "20",
+                                    "background": [
+                                      {
+                                        "type": "solid",
+                                        "color": "#fbf9f6"
+                                      }
+                                    ],
+                                    "text_color": "#000000",
+                                    "corners": 4,
+                                    "type": "_template_button",
+                                    "width": {
+                                      "type": "wrap_content",
+                                      "constrained": true
+                                    },
+                                    "font_size": 18
+                                  },
+                                  {
+                                    "text": "21",
+                                    "background": [
+                                      {
+                                        "type": "solid",
+                                        "color": "#fbf9f6"
+                                      }
+                                    ],
+                                    "text_color": "#000000",
+                                    "corners": 4,
+                                    "type": "_template_button",
+                                    "width": {
+                                      "type": "wrap_content",
+                                      "constrained": true
+                                    },
+                                    "font_size": 18,
+                                    "height": {
+                                      "type": "fixed",
+                                      "value": 68
+                                    }
+                                  },
+                                  {
+                                    "text": "21",
+                                    "background": [
+                                      {
+                                        "type": "solid",
+                                        "color": "#fbf9f6"
+                                      }
+                                    ],
+                                    "text_color": "#000000",
+                                    "corners": 4,
+                                    "type": "_template_button",
+                                    "width": {
+                                      "type": "wrap_content",
+                                      "constrained": true
+                                    },
+                                    "font_size": 18
+                                  },
+                                  {
+                                    "text": "21",
+                                    "background": [
+                                      {
+                                        "type": "solid",
+                                        "color": "#fbf9f6"
+                                      }
+                                    ],
+                                    "text_color": "#000000",
+                                    "corners": 4,
+                                    "type": "_template_button",
+                                    "width": {
+                                      "type": "wrap_content",
+                                      "constrained": true
+                                    },
+                                    "font_size": 18
+                                  },
+                                  {
+                                    "text": "21",
+                                    "background": [
+                                      {
+                                        "type": "solid",
+                                        "color": "#fbf9f6"
+                                      }
+                                    ],
+                                    "text_color": "#000000",
+                                    "corners": 4,
+                                    "type": "_template_button",
+                                    "width": {
+                                      "type": "wrap_content",
+                                      "constrained": true
+                                    },
+                                    "font_size": 18
+                                  }
+                                ],
+                                "content_alignment_horizontal": "center",
+                                "content_alignment_vertical": "center",
+                                "height": {
+                                  "type": "wrap_content"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type": "container",
+                            "width": {
+                              "type": "match_parent"
+                            },
+                            "height": {
+                              "type": "fixed",
+                              "value": 200
+                            },
+                            "items": [
+                              {
+                                "type": "text",
+                                "text": "Шторы",
+                                "width": {
+                                  "type": "fixed",
+                                  "value": 100
+                                },
+                                "font_size": 18,
+                                "margins": {
+                                  "bottom": 15
+                                }
+                              },
+                              {
+                                "type": "container",
+                                "width": {
+                                  "type": "match_parent"
+                                },
+                                "height": {
+                                  "type": "wrap_content",
+                                  "constrained": false
+                                },
+                                "items": [
+                                  {
+                                    "type": "image",
+                                    "image_url": "https://www.clipartmax.com/png/middle/209-2095167_arrow-icon-clip-art-file-down-arrow-icon-png-balin-back-to.png",
+                                    "width": {
+                                      "type": "fixed",
+                                      "value": 100
+                                    },
+                                    "height": {
+                                      "type": "fixed",
+                                      "value": 50
+                                    },
+                                    "preload_required": true,
+                                    "margins": {
+                                      "right": 10
+                                    }
+                                  },
+                                  {
+                                    "text": "Stop",
+                                    "background": [
+                                      {
+                                        "type": "solid",
+                                        "color": "#fbf9f6"
+                                      }
+                                    ],
+                                    "text_color": "#e17c06",
+                                    "corners": 4,
+                                    "type": "_template_button",
+                                    "width": {
+                                      "type": "fixed",
+                                      "value": 150
+                                    },
+                                    "paddings": {
+                                      "top": 16,
+                                      "right": 28,
+                                      "bottom": 15,
+                                      "left": 40
+                                    },
+                                    "height": {
+                                      "type": "fixed",
+                                      "value": 50
+                                    },
+                                    "font_size": 18,
+                                    "alignment_vertical": "top"
+                                  },
+                                  {
+                                    "type": "image",
+                                    "image_url": "https://www.clipartmax.com/png/middle/209-2095167_arrow-icon-clip-art-file-down-arrow-icon-png-balin-back-to.png",
+                                    "width": {
+                                      "type": "fixed",
+                                      "value": 100
+                                    },
+                                    "height": {
+                                      "type": "fixed",
+                                      "value": 50
+                                    },
+                                    "preload_required": true,
+                                    "transform": {
+                                      "rotation": 180
+                                    },
+                                    "margins": {
+                                      "left": 10
+                                    }
+                                  }
+                                ],
+                                "orientation": "horizontal",
+                                "separator": {
+                                  "style": {
+                                    "type": "shape_drawable"
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ],
+                        "column_count": 2,
+                        "orientation": "horizontal",
+                        "height": {
+                          "type": "wrap_content"
+                        }
+                      }
+                    },
+                    {
+                      "title": "Multimedia",
+                      "div": {
+                        "type": "container",
+                        "width": {
+                          "type": "match_parent"
+                        },
+                        "height": {
+                          "type": "fixed",
+                          "value": 200
+                        },
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "text",
+                            "width": {
+                              "type": "fixed",
+                              "value": 100
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "tab_title_style": {
+                    "font_size": 20,
+                    "item_spacing": 10
+                  },
+                  "margins": {
+                    "left": 15,
+                    "right": 15
+                  },
+                  "height": {
+                    "type": "match_parent"
+                  }
+                }
+              ]
+            }
+          ],
+          "background": [
+            {
+              "color": "#F1EBDC",
+              "type": "solid"
+            }
+          ],
+          "height": {
+            "type": "match_parent"
+          },
+          "orientation": "overlap",
+          "type": "container"
+        }
+      }
+    ],
+    "variables": [
+      {
+        "type": "boolean",
+        "name": "ac_on",
+        "value": true
+      }
+    ]
+  },
+  "templates": {
+    "_template_lottie": {
+      "type": "gif",
+      "scale": "fit",
+      "extensions": [
+        {
+          "id": "lottie",
+          "params": {
+            "$lottie_url": "lottie_url"
+          }
+        }
+      ],
+      "gif_url": "https://empty"
+    },
+    "_template_button": {
+      "type": "text",
+      "content_alignment_horizontal": "center",
+      "border": {
+        "$corner_radius": "corners"
+      },
+      "paddings": {
+        "bottom": 24,
+        "left": 28,
+        "right": 28,
+        "top": 22
+      },
+      "width": {
+        "type": "wrap_content"
+      }
+    }
+  }
+}
